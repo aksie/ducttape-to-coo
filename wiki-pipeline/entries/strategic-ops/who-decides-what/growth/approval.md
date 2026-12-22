@@ -1,6 +1,6 @@
 ---
 entry: strategic-ops/who-decides-what/growth
-last_updated: 2026-11-17
+last_updated: 2026-12-22
 ---
 
 ## Editorial pass — readability, 2026-08-10
@@ -158,10 +158,10 @@ Still no claim block changed:
 ### c-013
 - Status: approved_with_edit
 - Flags: []
-- Reviewer notes: "Readability pass 2026-08-10: reworded; promoted to action 1 because it is the cheapest habit to start with."
+- Reviewer notes: "Readability pass 2026-08-10: reworded; promoted to action 1 because it is the cheapest habit to start with. 2026-12-22: moved to action 4, and softened, because 'who did you check with?' sounded like a test that stops people in their tracks; same idea, asked with curiosity."
 - Reviewed by: "aksie"
-- Reviewed date: 2026-08-10 12:30
-- Edited claim text: 1. **Ask "who did you check with?" until people stop needing the prompt.** Owning a decision means checking cross-effects before calling it — "did you check with the platform owner what this means for them?" If not, it goes back. Most people consult once they know that deciding alone is allowed but deciding unchecked is not.
+- Reviewed date: 2026-12-22 15:08
+- Edited claim text: 4. **Make "who else does this affect?" a normal part of every decision.** Owning a decision includes a quick look at the effects on other teams — "have you talked to the platform owner about what this means for them?" Ask it with curiosity, not as a test. Most people start doing it on their own once they know that deciding alone is allowed, and that a quick check with the people affected is part of deciding well.
    <!-- sources: src-070 (serial-ceo) -->
 
 ### c-014
